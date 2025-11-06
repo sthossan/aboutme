@@ -1,8 +1,10 @@
-# Tanvir Hossan – Software Engineer
+### Hey 👋, I'm Tanvir!
 
-👋 Hi, I’m Tanvir!  
+[![](https://img.shields.io/badge/-@sthossan-%23181717?style=flat-square&logo=github)](https://github.com/sthossan)
+[![](https://img.shields.io/badge/-Tanvir%20Hossan-blue?style=flat-square&logo=LinkedIn&logoColor=white&label=LinkedIn&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fsthossan%2F
+)](https://www.linkedin.com/in/sthossan/)
 
-I’m a **software engineer with over 10 years of experience** in building web and enterprise applications. I specialize in **.NET technologies, SQL Server, and modern front-end frameworks**, and I have extensive experience with both relational and NoSQL databases.  
+I’m a **full stack software engineer with over 10 years of experience** in building web and enterprise applications. I specialize in **.NET technologies, SQL Server, and modern front-end frameworks**, and I have extensive experience with both relational and NoSQL databases.  
 
 I’ve led development teams and contributed to a wide range of projects including **ERP systems, video streaming platforms, and police management solutions**. I’m passionate about **solving complex problems**, delivering efficient solutions, and continuously improving my technical and leadership skills.  
 
@@ -44,6 +46,3 @@ Windows, Linux, Docker (basic), Git, REST APIs, Microservices
 
 ---
 
-## 📫 Contact Me
-
-- LinkedIn: [my-linkedin-profile](https://www.linkedin.com/in/sthossan/) 
